@@ -1,0 +1,77 @@
+TP53调控网络分析报告
+==================================================
+
+1. 数据概览
+------------------------------
+总文献记录数: 2872
+提取的相互作用数: 219
+提取的突变信息数: 2002
+构建的网络数: 14
+
+2. 网络统计信息
+------------------------------
+
+global:
+  节点数: 11
+  边数: 8
+  网络密度: 0.0727
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 0
+  调控TP53的基因数: 6
+
+Acute Myeloid Leukemia:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+
+Glioblastoma Multiforme:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+
+Hepatocellular Carcinoma:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 0
+  调控TP53的基因数: 1
+
+3. 突变信息统计
+------------------------------
+各癌症类型的突变记录数:
+  Hepatocellular Carcinoma: 400
+  Lung Adenocarcinoma: 263
+  Glioblastoma Multiforme: 220
+  Acute Myeloid Leukemia: 161
+  Head and Neck Squamous Cell Carcinoma: 140
+  Esophageal Carcinoma: 118
+  Cervical Carcinoma: 92
+  Pancreatic Ductal Adenocarcinoma: 92
+  Colorectal Adenocarcinoma: 92
+  Adrenocortical Carcinoma: 67
+  Gastric Adenocarcinoma: 65
+  Sarcoma: 62
+  Lung Squamous Cell Carcinoma: 46
+  Prostate Adenocarcinoma: 31
+  Thyroid Papillary Carcinoma: 23
+  Cholangiocarcinoma: 19
+  Kidney Chromophobe Carcinoma: 18
+  Breast Ductal Carcinoma: 15
+  Bladder Urothelial Carcinoma: 14
+  Mesothelioma: 10
+  Lower Grade Glioma: 9
+  Skin Cutaneous Melanoma: 8
+  Thymoma: 7
+  Kidney Clear Cell Carcinoma: 7
+  Uveal Melanoma: 7
+  Ovarian Serous Adenocarcinoma: 6
+  Breast Lobular Carcinoma: 5
+  Uterine Carcinosarcoma: 4
+  Testicular Germ Cell Cancer: 1

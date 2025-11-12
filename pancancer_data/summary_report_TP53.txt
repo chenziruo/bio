@@ -1,0 +1,124 @@
+PanCancer数据下载汇总报告 - TP53
+============================================================
+下载时间: 2025-10-15 20:16:02
+总癌症类型数: 29
+总记录数: 2872
+
+详细信息:
+------------------------------------------------------------
+Hepatocellular Carcinoma:
+  记录数: 524
+  文件: pancancer_data/Hepatocellular_Carcinoma_TP53_data.csv
+
+Lung Adenocarcinoma:
+  记录数: 386
+  文件: pancancer_data/Lung_Adenocarcinoma_TP53_data.csv
+
+Glioblastoma Multiforme:
+  记录数: 312
+  文件: pancancer_data/Glioblastoma_Multiforme_TP53_data.csv
+
+Acute Myeloid Leukemia:
+  记录数: 220
+  文件: pancancer_data/Acute_Myeloid_Leukemia_TP53_data.csv
+
+Head and Neck Squamous Cell Carcinoma:
+  记录数: 198
+  文件: pancancer_data/Head_and_Neck_Squamous_Cell_Carcinoma_TP53_data.csv
+
+Esophageal Carcinoma:
+  记录数: 186
+  文件: pancancer_data/Esophageal_Carcinoma_TP53_data.csv
+
+Cervical Carcinoma:
+  记录数: 174
+  文件: pancancer_data/Cervical_Carcinoma_TP53_data.csv
+
+Colorectal Adenocarcinoma:
+  记录数: 133
+  文件: pancancer_data/Colorectal_Adenocarcinoma_TP53_data.csv
+
+Pancreatic Ductal Adenocarcinoma:
+  记录数: 128
+  文件: pancancer_data/Pancreatic_Ductal_Adenocarcinoma_TP53_data.csv
+
+Gastric Adenocarcinoma:
+  记录数: 109
+  文件: pancancer_data/Gastric_Adenocarcinoma_TP53_data.csv
+
+Sarcoma:
+  记录数: 86
+  文件: pancancer_data/Sarcoma_TP53_data.csv
+
+Adrenocortical Carcinoma:
+  记录数: 71
+  文件: pancancer_data/Adrenocortical_Carcinoma_TP53_data.csv
+
+Prostate Adenocarcinoma:
+  记录数: 65
+  文件: pancancer_data/Prostate_Adenocarcinoma_TP53_data.csv
+
+Lung Squamous Cell Carcinoma:
+  记录数: 51
+  文件: pancancer_data/Lung_Squamous_Cell_Carcinoma_TP53_data.csv
+
+Kidney Chromophobe Carcinoma:
+  记录数: 38
+  文件: pancancer_data/Kidney_Chromophobe_Carcinoma_TP53_data.csv
+
+Cholangiocarcinoma:
+  记录数: 34
+  文件: pancancer_data/Cholangiocarcinoma_TP53_data.csv
+
+Bladder Urothelial Carcinoma:
+  记录数: 21
+  文件: pancancer_data/Bladder_Urothelial_Carcinoma_TP53_data.csv
+
+Breast Ductal Carcinoma:
+  记录数: 21
+  文件: pancancer_data/Breast_Ductal_Carcinoma_TP53_data.csv
+
+Thyroid Papillary Carcinoma:
+  记录数: 19
+  文件: pancancer_data/Thyroid_Papillary_Carcinoma_TP53_data.csv
+
+Kidney Clear Cell Carcinoma:
+  记录数: 15
+  文件: pancancer_data/Kidney_Clear_Cell_Carcinoma_TP53_data.csv
+
+Mesothelioma:
+  记录数: 15
+  文件: pancancer_data/Mesothelioma_TP53_data.csv
+
+Skin Cutaneous Melanoma:
+  记录数: 13
+  文件: pancancer_data/Skin_Cutaneous_Melanoma_TP53_data.csv
+
+Lower Grade Glioma:
+  记录数: 11
+  文件: pancancer_data/Lower_Grade_Glioma_TP53_data.csv
+
+Uveal Melanoma:
+  记录数: 10
+  文件: pancancer_data/Uveal_Melanoma_TP53_data.csv
+
+Breast Lobular Carcinoma:
+  记录数: 8
+  文件: pancancer_data/Breast_Lobular_Carcinoma_TP53_data.csv
+
+Testicular Germ Cell Cancer:
+  记录数: 8
+  文件: pancancer_data/Testicular_Germ_Cell_Cancer_TP53_data.csv
+
+Thymoma:
+  记录数: 8
+  文件: pancancer_data/Thymoma_TP53_data.csv
+
+Ovarian Serous Adenocarcinoma:
+  记录数: 5
+  文件: pancancer_data/Ovarian_Serous_Adenocarcinoma_TP53_data.csv
+
+Uterine Carcinosarcoma:
+  记录数: 3
+  文件: pancancer_data/Uterine_Carcinosarcoma_TP53_data.csv
+

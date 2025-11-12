@@ -1,0 +1,19 @@
+TP53调控网络演示结果
+==============================
+
+网络统计:
+  nodes: 8
+  edges: 6
+  density: 0.10714285714285714
+  tp53_targets: 0
+  tp53_regulators: 5
+  avg_out_degree: 1.0
+  max_out_degree: 1
+
+网络边列表:
+  ARE -> TP53 (binding, 证据数: 2)
+  BEEN -> TP53 (binding, 证据数: 2)
+  EXPRESSION -> TP53 (binding, 证据数: 2)
+  FREQUENTLY -> TP53 (binding, 证据数: 2)
+  MDM2 -> REGION (activation, 证据数: 2)
+  TUMOR -> TP53 (inhibition, 证据数: 3)

@@ -1,0 +1,34 @@
+source,target,type,evidence,cancer_type,pmid
+P53,BAX,regulation,A signal network involving coactivated NF-kappaB and STAT3 and altered p53 modulates BAX/BCL-XL expr...,Head and Neck Squamous Cell Carcinoma,18172861
+TUMOR,TP53,inhibition,We previously showed that CK2 is often aberrantly expressed and activated in head and neck squamous ...,Head and Neck Squamous Cell Carcinoma,25379016
+PI3K,CURTAIL,inhibition,PI3K inhibitors curtail MYC-dependent mutant p53 gain-of-function in head and neck squamous cell car...,Head and Neck Squamous Cell Carcinoma,31969334
+MDM2,REGION,activation,"Recently, an important SNP was discovered in the MDM2 promoter region, which could affect the tumori...",Head and Neck Squamous Cell Carcinoma,18568525
+EXPRESSION,TP53,binding,We set out to identify microRNAs (miRNAs) whose expression associates with TP53 mutation and surviva...,Head and Neck Squamous Cell Carcinoma,24107801
+EXPRESSION,TP53,binding,We previously identified a signature of 12 miRNAs whose aberrant expression associated with TP53 mut...,Head and Neck Squamous Cell Carcinoma,30925916
+TUMOR,TP53,inhibition,Hepatocellular carcinoma (HCC) is associated with hepatitis B virus (HBV) chronicity and dietary exp...,Hepatocellular Carcinoma,23200676
+WERE,TP53,binding,RESULTS: The Genome-wide association analysis indicated that rs2797992 with a P value of 4.35 x 10(-...,Hepatocellular Carcinoma,27186304
+MYC,FUNCTION,activation,"Indeed, co-treatment of p53-RS-containing, but not wild-type p53 or p53-null, HCC cells with PD-0332...",Hepatocellular Carcinoma,31747859
+ARE,TP53,binding,"CONCLUSION: rs2797992 of PLCE1 gene and rs6950826 of EGFR gene are associated with TP53 expression, ...",Hepatocellular Carcinoma,27186304
+STRONGLY,TP53,binding,"Finally, we discovered that mutations and copy number variations of m6A regulators, conferring worse...",Hepatocellular Carcinoma,32850303
+MYC,UPON,activation,Mutant p53 Gains Its Function via c-Myc Activation upon CDK4 Phosphorylation at Serine 249 and Conse...,Hepatocellular Carcinoma,29225033
+ARE,TP53,binding,ALDH1L1 variant rs2276724 and mRNA expression predict post-operative clinical outcomes and are assoc...,Hepatocellular Carcinoma,28714006
+THEIR,MDM2,binding,"Individually, the variant genotypes of TP53 rs1042522 and MDM4 rs4245739 were associated with AML su...",Acute Myeloid Leukemia,32492903
+USUALLY,TP53,binding,Aberrant overexpression of the p53 protein is usually associated with TP53 alterations and a complex...,Acute Myeloid Leukemia,30117185
+FREQUENTLY,TP53,binding,"Paediatric ACC is frequently associated with TP53 mutations, with particularly high incidence in Sou...",Adrenocortical Carcinoma,32147670
+ACC,TP53,binding,"In children, ACC is associated with inherited cancer syndromes with 50-80% of childhood-ACC associat...",Adrenocortical Carcinoma,33326033
+NOT,TP53,activation,"Heavy alcohol consumption may trigger previously known and unknown SCNAs, but may not induce TP53 mu...",Cervical Carcinoma,24278325
+MDM2,SYNERGIZES,binding,Disruption of p73-MDM2 binding synergizes with gemcitabine to induce apoptosis in HuCCT1 cholangioca...,Cholangiocarcinoma,20422343
+MDM2,USING,binding,Here we show that disruption of p53-MDM2 binding using the MDM2-specific inhibitor Nutlin activates ...,Testicular Germ Cell Cancer,20372076
+BEEN,TP53,binding,MGMT promoter methylation has been associated with TP53 G: C to A:T transition mutations in various ...,Glioblastoma Multiforme,19100509
+BEEN,TP53,binding,Inhibitor of DNA Binding 4 (ID4) is a member of the helix-loop-helix ID family of transcription fact...,Glioblastoma Multiforme,23613880
+TP53,TEMOZOLOMIDE,activation,This study aimed to investigate the possible mechanism of mutant TP53 inducing temozolomide resistan...,Glioblastoma Multiforme,23224642
+TUMOR,TP53,inhibition,Common genetic alterations in GBM include gene amplification of epidermal growth factor receptor (EG...,Glioblastoma Multiforme,12826827
+FREQUENTLY,TP53,binding,"Glioblastoma is frequently associated with TP53 mutation, which is linked to a worse prognosis and r...",Glioblastoma Multiforme,32704022
+NESG1,EGFR,activation,"Knockdown of NESG1 activated EGFR/Ras/ERK/c-Myc signaling and further downregulated p53 expression, ...",Lung Adenocarcinoma,33997178
+ALTERATIONS,TP53,regulation,"MBCs and UCSs harbored recurrent genetic alterations affecting TP53, PIK3CA and PTEN, similar patter...",Uterine Carcinosarcoma,33021035
+GTE,AKT,inhibition,"Furthermore, we showed that GTE inhibited Akt activation and the levels of mutant p53 protein, and i...",Pancreatic Ductal Adenocarcinoma,22116673
+WHICH,KRAS,activation,"Here, we uncover sequence-specific changes in RNA splicing enforced by mutant p53 which enhance KRAS...",Pancreatic Ductal Adenocarcinoma,32559497
+BRCA1,PROTEIN,binding,Mutations in known cancer drivers AT-rich interaction domain 1A (ARID1A) and BRCA1 associated protei...,Kidney Clear Cell Carcinoma,26864202
+TRANSFER,PTEN,activation,In this study we evaluated whether reintroducing P53 using non-viral gene transfer enhances PTEN-med...,Prostate Adenocarcinoma,19165235
+MDM2,REGION,activation,"PURPOSE: MDM2 is a major negative regulator of p53, and a single nucleotide polymorphism in the MDM2...",Kidney Chromophobe Carcinoma,17634539
+TP53,MUTATIONS,activation,Dramatic Responses of Recurrent Upper Urinary Tract Urothelial Carcinoma Harboring FGFR3 and TP53 Ac...,Bladder Urothelial Carcinoma,33790580

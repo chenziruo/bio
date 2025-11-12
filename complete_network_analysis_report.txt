@@ -1,0 +1,120 @@
+TP53调控网络分析报告
+==================================================
+
+1. 数据概览
+------------------------------
+总文献记录数: 2872
+提取的相互作用数: 219
+提取的突变信息数: 2002
+构建的网络数: 20
+
+2. 网络统计信息
+------------------------------
+
+global:
+  节点数: 28
+  边数: 21
+  网络密度: 0.0278
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 3
+  调控TP53的基因数: 10
+
+Acute Myeloid Leukemia:
+  节点数: 5
+  边数: 3
+  网络密度: 0.1500
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 1
+  调控TP53的基因数: 1
+
+Cervical Carcinoma:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+
+Esophageal Carcinoma:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 0
+  调控TP53的基因数: 1
+
+Glioblastoma Multiforme:
+  节点数: 4
+  边数: 2
+  网络密度: 0.1667
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 0
+  调控TP53的基因数: 1
+
+Head and Neck Squamous Cell Carcinoma:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 0
+  调控TP53的基因数: 1
+
+Hepatocellular Carcinoma:
+  节点数: 3
+  边数: 2
+  网络密度: 0.3333
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+  TP53调控的基因数: 1
+  调控TP53的基因数: 1
+
+Lung Adenocarcinoma:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+
+Sarcoma:
+  节点数: 2
+  边数: 1
+  网络密度: 0.5000
+  平均聚类系数: 0.0000
+  平均路径长度: inf
+
+3. 突变信息统计
+------------------------------
+各癌症类型的突变记录数:
+  Hepatocellular Carcinoma: 400
+  Lung Adenocarcinoma: 263
+  Glioblastoma Multiforme: 220
+  Acute Myeloid Leukemia: 161
+  Head and Neck Squamous Cell Carcinoma: 140
+  Esophageal Carcinoma: 118
+  Cervical Carcinoma: 92
+  Pancreatic Ductal Adenocarcinoma: 92
+  Colorectal Adenocarcinoma: 92
+  Adrenocortical Carcinoma: 67
+  Gastric Adenocarcinoma: 65
+  Sarcoma: 62
+  Lung Squamous Cell Carcinoma: 46
+  Prostate Adenocarcinoma: 31
+  Thyroid Papillary Carcinoma: 23
+  Cholangiocarcinoma: 19
+  Kidney Chromophobe Carcinoma: 18
+  Breast Ductal Carcinoma: 15
+  Bladder Urothelial Carcinoma: 14
+  Mesothelioma: 10
+  Lower Grade Glioma: 9
+  Skin Cutaneous Melanoma: 8
+  Thymoma: 7
+  Kidney Clear Cell Carcinoma: 7
+  Uveal Melanoma: 7
+  Ovarian Serous Adenocarcinoma: 6
+  Breast Lobular Carcinoma: 5
+  Uterine Carcinosarcoma: 4
+  Testicular Germ Cell Cancer: 1
